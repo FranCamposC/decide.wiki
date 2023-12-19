@@ -1,6 +1,4 @@
 # DIARIO DE EQUIPO
-## Proyecto SkillSetGo
-### 18/12/2023
 
 ## Acta de Reunión 28/09
 **Fecha:** 28 de septiembre de 2023  
