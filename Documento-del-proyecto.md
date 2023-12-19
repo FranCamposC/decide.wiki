@@ -68,7 +68,7 @@ Todos estos subsistemas agregan varios framework de alto nivel, así como varias
 
 Para la propuesta de un ejercicio, hemos decidido importar un censo desde Excel. Para ello, damos por hecho la configuración del entorno ya mencionada. Un miembro del equipo comunica la incidencia creando una issue, en este caso, se llamaría “Incremento-Importación_Censo_Excel(Census)”.
 
-La issue tiene que asignar una persona del equipo y la etiqueta del tipo de prioridad. A partir de “git checkout -b” cambiaremos a una nueva rama llamada “feature/Importación_Censo_Excel” y se realizarán los cambios necesarios para  resolución del problema junto un test para la comprobación del correcto funcionamiento. Finalmente, junto con los commit atómicos, realizamos `git push` con una pull request hacia la rama develop.
+La issue tiene que asignar una persona del equipo y la etiqueta del tipo de prioridad. A partir de `git checkout -b` cambiaremos a una nueva rama llamada “feature/Importación_Censo_Excel” y se realizarán los cambios necesarios para  resolución del problema junto un test para la comprobación del correcto funcionamiento. Finalmente, junto con los commit atómicos, realizamos `git push` con una pull request hacia la rama develop.
 
 
 ## Descripción del sistema
